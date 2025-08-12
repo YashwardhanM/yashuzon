@@ -1,5 +1,5 @@
 # ecom
-A django  based management system to handle the purchase and sale of commodities 
+A django based management system to handle the purchase and sale of commodities 
 
 <!-- GETTING STARTED -->
 ## Getting Started
@@ -11,7 +11,7 @@ To get a local copy up and running follow these simple example steps.
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/string-yashu/ecom
+   git clone https://github.com/YashwardhanM/yashuzon
    ```
 2. Install Relevent Packages
    ```sh
