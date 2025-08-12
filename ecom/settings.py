@@ -30,7 +30,7 @@ SECRET_KEY = env("SECRET_KEY")
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ["localhost", "eurekamart.me", "40.80.89.74"]
+ALLOWED_HOSTS = ["localhost", "yashumart.me", "40.80.89.74"]
 
 
 # Application definition
@@ -192,13 +192,13 @@ if "WEBSITE_HOSTNAME" in os.environ:
     from .azure import *
 CSRF_TRUSTED_ORIGINS = [
     "http://localhost:1337",
-    "http://eurekamart.me",
-    "https://eurekamart.me",
-    "http://eurekamart.me:1337",
+    "http://yashumart.me",
+    "https://yashumart.me",
+    "http://yashumart.me:1337",
 ]
 CORS_ORIGIN_WHITELIST = [
     "http://localhost:1337",
-    "http://eurekamart.me:1337",
-    "https://eurekamart.me",
-    "http://eurekamart.me:1337",
+    "http://yashumart.me:1337",
+    "https://yashumart.me",
+    "http://yashumart.me:1337",
 ]

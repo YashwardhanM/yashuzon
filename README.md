@@ -11,7 +11,7 @@ To get a local copy up and running follow these simple example steps.
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/string-eureka/ecom
+   git clone https://github.com/string-yashu/ecom
    ```
 2. Install Relevent Packages
    ```sh
@@ -31,4 +31,4 @@ To get a local copy up and running follow these simple example steps.
    ```sh
    python manage.py createsuperuser
    ```
-6. You'll all set to use EurekaMart!
+6. You'll all set to use yashuMart!

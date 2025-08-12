@@ -21,7 +21,7 @@ services:
       - postgres_data:/var/lib/postgresql/data/
     environment:
       - POSTGRES_USER=postgres
-      - POSTGRES_PASSWORD=eureka
+      - POSTGRES_PASSWORD=yashu
       - POSTGRES_DB=dbtest
 
 volumes:

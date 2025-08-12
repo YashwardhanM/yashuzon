@@ -132,9 +132,9 @@ def create_order(request):
         vendor.save()
 
         send_mail(
-            subject=f"EurekaMart: New Order Recieved!",
+            subject=f"yashuMart: New Order Recieved!",
             from_email="f20221270@pilani.bits-pilani.ac.in",
-            message=f"You have recieved an order from {request.user.customer} on EurekaMart",
+            message=f"You have recieved an order from {request.user.customer} on yashuMart",
             recipient_list=[cart_item.item.vendor.user.email],
         )
 
